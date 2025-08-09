@@ -1,0 +1,63 @@
+/* Début mise en forme générale de la page */
+
+body{
+    font-family: Arial, Helvetica, Verdana, sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: normal;
+    font-stretch: normal;
+    color: black;
+    margin: 0;
+}
+
+/* Finise en forme générale de la page */
+
+/* Début mise en forme menu */
+
+#menu{
+   font-family: Verdana, Helvetica, sans-serif;
+   font-size: 1.5em;
+   background-color: aquamarine;
+   border: 7px double red;
+   width: 70%;
+   margin: 0 auto;
+   min-width: 160px;
+}
+
+/* Fin mise en forme menu */
+
+/* Début mise en forme lien menu */
+
+#menu a{
+    text-decoration: none;
+    color: black;
+    cursor: pointer;     
+ }
+
+ /* Fin mise en forme lien a */
+
+/* Début mise en forme nav */
+
+.nav{
+    display: inline-block;
+    padding: 1em;
+    width: calc(100% / 5);
+    min-width: 160px;
+    text-align: center;
+    box-sizing: border-box;  
+    border: 10px solid rgba(255, 255, 255, 0);
+ }
+
+ /* Fin mise en forme nav */
+
+ /* Début mise en forme rolover au survol */
+
+
+.nav:hover{
+    border: 10px solid rgba(255, 255, 255, 1);
+    font-weight: bold;
+     
+ }
+
+
+ /* Fin mise en forme rolover au survol */
